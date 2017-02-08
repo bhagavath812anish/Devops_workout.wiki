@@ -20,3 +20,15 @@ update package
 
 
 
+Step 2 — Installing CouchDB
+
+install couchdb
+
+sudo apt-get install couchdb -y
+
+
+CouchDB runs on localhost and uses the port 5984.
+
+curl localhost:5984
+
+Note: If you don't have curl installed, you can use the sudo apt-get install curl command to install it.
