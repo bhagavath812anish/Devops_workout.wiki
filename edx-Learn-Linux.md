@@ -56,3 +56,15 @@ tail	Used to print the last 10 lines of a file by default. You can change the nu
         doing -n 15  or just -15 if you wanted to look at the last 15 lines instead of the default.
 head	The opposite of tail; by default it prints the first 10 lines of a file.
 
+To set the time stamp to a specific time:
+$ touch -t 03201600 myfile
+
+This sets the file, myfile's, time stamp to 4 p.m., March 20th (03 20 1600).
+
+
+Removing a File
+
+mv	Rename a file 
+rm	Remove a file 
+rm –f	Forcefully remove a file
+rm –i	Interactively remove a file
