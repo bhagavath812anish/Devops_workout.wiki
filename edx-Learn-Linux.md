@@ -68,3 +68,14 @@ mv	Rename a file
 rm	Remove a file 
 rm –f	Forcefully remove a file
 rm –i	Interactively remove a file
+mv	Rename a directory
+rmdir	Remove an empty directory
+rm -rf	Forcefully remove a directory recursively
+
+
+I/O Redirection
+
+do_something < input-file
+
+If you want to send the output to a file, use the greater-than sign (>) as in:
+$ do_something > output-file
