@@ -79,3 +79,14 @@ do_something < input-file
 
 If you want to send the output to a file, use the greater-than sign (>) as in:
 $ do_something > output-file
+
+
+Wildcards and Matching File Names
+
+You can search for a filename containing specific characters using wildcards.
+
+Wildcard	Result
+? 	Matches any single character
+*	Matches any string of characters
+[set]	Matches any character in the set of characters, for example [adf] will match any occurrence of "a", "d", or "f"
+[!set]	Matches any character not in the set of characters
