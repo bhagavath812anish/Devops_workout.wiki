@@ -6,14 +6,18 @@ Create 3 virtual machine VM_1 ,VM_2,Haproxy
 Install Apache2 on  VM_1 & VM_2
 Go inside VM_1 & VM_2 machine 
 vim /var/www/html/index.html
-`add follow code 
-> `"<!DOCTYPE html>`
-> `<html>`
-> `<body>`
-> `<h1>Sever 1</h1>`
-> `</boy>`
-> `</html>"`
-  do it same for VM_2  sever 2 instead of server 1
+add follow code 
+
+
+> <!DOCTYPE html>
+> <html>
+> <body>
+> <h1>Sever 1</h1>
+> </body>
+> </html>
+
+
+do it same for VM_2  sever 2 instead of server 1
 start apache2 on both machine 
 
 
