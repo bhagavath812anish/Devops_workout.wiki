@@ -9,12 +9,12 @@ vim /var/www/html/index.html
 add follow code 
 
 
-> <!DOCTYPE html>
-> <html>
-> <body>
-> <h1>Sever 1</h1>
-> </body>
-> </html>
+`> <!DOCTYPE html>`
+`> <html>`
+`> <body>`
+`> <h1>Sever 1</h1>`
+`> </body>`
+`> </html>`
 
 
 do it same for VM_2  sever 2 instead of server 1
