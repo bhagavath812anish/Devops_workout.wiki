@@ -23,26 +23,26 @@ start apache2 on both machine
 
 create HAProxy
 change super user
-   	apt-get update
+   	* apt-get update
 install haproxy
-   	apt-get install haproxy -y
+   	* apt-get install haproxy -y
 Enable haproxy
- 	goto vim /etc/defau;t/haproxy 
- 	change Enable 0 as 1
+ 	* goto vim /etc/defau;t/haproxy 
+        * change Enable 0 as 1
 Added server file to haproxt.cfg
-	goto vim /etc/haproxy/haproxy.cfg
-	add below line
-	 	frontend haproxy_in
-			bind *:80
-			default_backend haproxy_http
-		backend haproxy_http
-			balance roundrobin
-			mode http
-			Server VM_1 <IP:PORT> check
-			Server VM_2 <IP:PORT> check
+	* goto vim /etc/haproxy/haproxy.cfg
+	* add below line
+	 	**frontend haproxy_in**
+			**bind *:80**
+			**default_backend haproxy_http**
+		**backend haproxy_http**
+			**balance roundrobin**
+			**mode http**
+			**Server VM_1 <IP:PORT> check**
+			**Server VM_2 <IP:PORT> check**
             save it !
 Start haproxy
-          service haproxy reload
+          * service haproxy reload
 
 now ping all 3 ip 
 go to browser check haproxy IP vice versa it display server 1 and server 2 
