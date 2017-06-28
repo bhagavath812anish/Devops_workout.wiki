@@ -2,7 +2,7 @@ Sudo
 
  cd /etc/sudoers.d/
  create a file 
- # echo "student ALL=(ALL) ALL" > /etc/sudoers.d/student
+  '#echo "student ALL=(ALL) ALL" > /etc/sudoers.d/student"
  chmod 440 /etc/sudoers.d/student
 
 Rebooting and Shutting Down
